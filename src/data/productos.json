@@ -2,10 +2,11 @@
   {
     "nombre": "Torta Panqueque",
     "descripcion": "Capas de panqueque rellenas con manjar y crema.",
-    "precio": 25000,
+    "precio": 30000,
     "imagen": "/img/panqueque.jpg",
     "tipo": "Torta"
   },
+  
   {
     "nombre": "Torta Trufa",
     "descripcion": "Bizcocho húmedo con ganache de chocolate.",
