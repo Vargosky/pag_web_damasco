@@ -129,7 +129,7 @@
   {
     "nombre": "Kuchen Manzana Individual",
     "descripcion": "Porción individual de kuchen de manzana.",
-    "precio": 2000,
+    "precio": 2500,
     "imagen": "/img/kuchen_manzana_ind.jpg",
     "tipo": "Kuchen"
   },
