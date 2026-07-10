@@ -1,15 +1,15 @@
 [
   {
-    "nombre": "Torta Panqueque",
-    "descripcion": "Capas de panqueque rellenas con manjar y crema.",
+    "nombre": "Torta Panqueque Naranja",
+    "descripcion": "Capas de panqueque rellenas con manjar y crema de Naranja. 16 personas",
     "precio": 30000,
-    "imagen": "/img/panqueque.jpg",
+    "imagen": "/img/productos/tortas/panquequeNaranja.webp",
     "tipo": "Torta"
   },
   
   {
     "nombre": "Torta Trufa",
-    "descripcion": "Bizcocho húmedo con ganache de chocolate.",
+    "descripcion": "Bizcocho húmedo con ganache de chocolate. 16 personas",
     "precio": 25000,
     "imagen": "/img/trufa.jpg",
     "tipo": "Torta"
@@ -116,14 +116,14 @@
     "nombre": "Kuchen Manzana Grande",
     "descripcion": "Kuchen tradicional de manzana.",
     "precio": 15000,
-    "imagen": "/img/manzana.png",
+    "imagen": "/img/productos/kutchen/kuchen_manzana_tradicional.webp",
     "tipo": "Kuchen"
   },
   {
     "nombre": "Kuchen Sureño Grande",
     "descripcion": "Kuchen tradicional de sureño.",
     "precio": 15000,
-    "imagen": "/img/sureno.png",
+    "imagen": "/img/productos/kutchen/kuchen_sureño.png",
     "tipo": "Kuchen"
   },
   {
@@ -147,6 +147,15 @@
     "imagen": "/img/kuchen_durazno_ind.jpg",
     "tipo": "Kuchen"
   },
+
+  {
+    "nombre": "Kuchen Manzana con streusel",
+    "descripcion": "Kuchen Manzana con streusel",
+    "precio": 14000,
+    "imagen": "/img/productos/kutchen/kutchen_estroice_B.webp",
+    "tipo": "Kuchen"
+  },
+  
   {
     "nombre": "Kuchen Chocolate Blanco Grande",
     "descripcion": "Kuchen con cobertura de chocolate blanco.",
@@ -188,5 +197,13 @@
     "precio": 2200,
     "imagen": "/img/cheesecake_ind.jpg",
     "tipo": "Cheesecake"
+  },
+  {
+    "nombre": "Trufas",
+    "descripcion": "Bizcocho esponjoso con manhjar y con cobertura de chocolate.",
+    "precio": 800,
+    "imagen": "/img/productos/vitrina/trufas_B.webp",
+    "tipo": "Vitrina"
   }
+
 ]
